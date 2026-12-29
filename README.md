@@ -1,82 +1,125 @@
 <p align="center">
-  <img src="assets/terminal_hacker.svg" alt="nahuel@dev:~$ whoami" width="100%">
+  <img src="assets/portada.svg" alt="Nahuel Riveros, full stack .NET developer" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/nahuel-riveros-aquino-97627a237/"><img src="assets/icono_linkedin.svg" alt="LinkedIn" width="44"></a>
-  &nbsp;&nbsp;
-  <a href="https://nahuue.itch.io/"><img src="assets/icono_itch.svg" alt="itch.io" width="44"></a>
+  <a href="https://www.linkedin.com/in/nahuel-riveros-aquino-97627a237/"><img src="assets/boton_linkedin.svg" alt="LinkedIn" height="40"></a>
+  <a href="https://neojumper.dev"><img src="assets/boton_neo_jumper.svg" alt="Neo Jumper" height="40"></a>
+  <a href="https://nahuue.itch.io/"><img src="assets/boton_itch.svg" alt="itch.io" height="40"></a>
 </p>
 
-<img src="assets/linea_neon.svg" width="100%">
-
-## Tech stack
-
-<table align="center">
-  <tr>
-    <td><b>Web</b></td>
-    <td><img src="https://img.shields.io/badge/TypeScript-03060d?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Next.js-03060d?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/React-03060d?style=for-the-badge&logo=react&logoColor=white" alt="React"> <img src="https://img.shields.io/badge/Tailwind%20CSS-03060d?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/Prisma-03060d?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma"> <img src="https://img.shields.io/badge/JavaScript-03060d?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/badge/GSAP-03060d?style=for-the-badge&logo=greensock&logoColor=white" alt="GSAP"></td>
-  </tr>
-  <tr>
-    <td><b>Python</b></td>
-    <td><img src="https://img.shields.io/badge/Python-03060d?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Django-03060d?style=for-the-badge&logo=django&logoColor=white" alt="Django"> <img src="https://img.shields.io/badge/Flask-03060d?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"> <img src="https://img.shields.io/badge/SQLAlchemy-03060d?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy"></td>
-  </tr>
-  <tr>
-    <td><b>Mobile</b></td>
-    <td><img src="https://img.shields.io/badge/Flutter-03060d?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"> <img src="https://img.shields.io/badge/Dart-03060d?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"> <img src="https://img.shields.io/badge/Riverpod-03060d?style=for-the-badge&logo=flutter&logoColor=white" alt="Riverpod"> <img src="https://img.shields.io/badge/Supabase-03060d?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"></td>
-  </tr>
-  <tr>
-    <td><b>Data</b></td>
-    <td><img src="https://img.shields.io/badge/MySQL-03060d?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"> <img src="https://img.shields.io/badge/PostgreSQL-03060d?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/SQLite-03060d?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/SQL%20Server-03060d?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"> <img src="assets/badge_oracle.svg" alt="Oracle"></td>
-  </tr>
-  <tr>
-    <td><b>Also</b></td>
-    <td><img src="https://img.shields.io/badge/PHP-03060d?style=for-the-badge&logo=php&logoColor=white" alt="PHP"> <img src="https://img.shields.io/badge/Java-03060d?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/C%23-03060d?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#"> <img src="https://img.shields.io/badge/.NET-03060d?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET"> <img src="https://img.shields.io/badge/Unity-03060d?style=for-the-badge&logo=unity&logoColor=white" alt="Unity"></td>
-  </tr>
-  <tr>
-    <td><b>Deploy & tools</b></td>
-    <td><img src="https://img.shields.io/badge/Vercel-03060d?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"> <img src="https://img.shields.io/badge/Cloudinary-03060d?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary"> <img src="https://img.shields.io/badge/Docker-03060d?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/GitHub%20Actions-03060d?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"> <img src="https://img.shields.io/badge/Git-03060d?style=for-the-badge&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/Figma-03060d?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"></td>
-  </tr>
-</table>
-
-<p align="center">
-  <img src="assets/lenguajes.svg" alt="Languages across all my repos, private ones included" width="100%">
-</p>
-<p align="center"><sub>Counted across all my repos, private ones included. HTML, CSS and the native code Flutter generates are left out.</sub></p>
-
-<img src="assets/linea_neon.svg" width="100%">
+I build the systems other people work with, from the database to the day they go live. By day I work with C#, .NET and SQL Server. On my own I ship web and mobile apps for local businesses in Paraguay.
 
 ## Projects
 
-| Project | What it is | Stack |
-|---|---|---|
-| [Warlon's](https://nahue404.github.io/warlons-demo/) | Digital menu demo for a restaurant, with delivery links. | HTML, CSS, GSAP |
-| [Vehicle Detector](https://github.com/Nahue404/Detector_de_vehiculos) | Detects vehicles in video with computer vision. | Python, OpenCV |
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/proyectos/jn_transportes.webp" alt="J.N. Transportes" width="100%">
+<h3>J.N. Transportes</h3>
+<p>Trip and driver payments for a trucking company. It reads the diesel price Petropar publishes and applies it to every trip and report.</p>
+<p><code>Django, PostgreSQL</code></p>
+<p>Private client system</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://play.google.com/store/apps/details?id=com.sanctorale.sanctorale_app"><img src="assets/proyectos/sanctorale.webp" alt="Sanctorale" width="100%"></a>
+<h3>Sanctorale</h3>
+<p>Sticker album with 1,000 saint cards: packs, daily trivia and trades between friends.</p>
+<p><code>Flutter, PostgreSQL, Supabase</code></p>
+<p><a href="https://play.google.com/store/apps/details?id=com.sanctorale.sanctorale_app">Get it on Google Play</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://opticasanantonio.neojumper.dev"><img src="assets/proyectos/optica_san_antonio.webp" alt="Óptica San Antonio" width="100%"></a>
+<h3>Óptica San Antonio</h3>
+<p>Catalog, stock and sales for an optician, run by the owner from his own panel.</p>
+<p><code>Django, PostgreSQL, Docker</code></p>
+<p><a href="https://opticasanantonio.neojumper.dev">Visit the site</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://casap.neojumper.dev"><img src="assets/proyectos/casap.webp" alt="Centro Ambulatorio San Antonio de Padua" width="100%"></a>
+<h3>Centro Ambulatorio San Antonio de Padua</h3>
+<p>Patients, staff and appointments for a community health center. Started in PHP, grew into Next.js.</p>
+<p><code>Next.js, React, Prisma, MySQL</code></p>
+<p><a href="https://casap.neojumper.dev">Visit the site</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://parroquiasanantoniodepadua.neojumper.dev"><img src="assets/proyectos/parroquia_san_antonio.webp" alt="Parroquia San Antonio de Padua" width="100%"></a>
+<h3>Parroquia San Antonio de Padua</h3>
+<p>Parish site with an admin panel and a songbook that transposes chords.</p>
+<p><code>Flask, MySQL</code></p>
+<p><a href="https://parroquiasanantoniodepadua.neojumper.dev">Visit the site</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://nahue404.github.io/warlons-demo/"><img src="assets/proyectos/warlons.webp" alt="Warlon's" width="100%"></a>
+<h3>Warlon's</h3>
+<p>Digital menu demo where the dish builds itself as you scroll.</p>
+<p><code>HTML, CSS, GSAP</code></p>
+<p><a href="https://nahue404.github.io/warlons-demo/">Open the demo</a></p>
+</td>
+</tr>
+</table>
 
-### Client work
+I also built a ticketing system for events, with encrypted QR codes checked at the door (Flask, MySQL), and a [vehicle detector](https://github.com/Nahue404/Detector_de_vehiculos) for video (Python, OpenCV).
 
-Private projects, so no code or links here.
+## Tech stack
 
-| Project | What it is |
-|---|---|
-| SANCTORALE | Sticker album app on Google Play: 1,000 saint cards, packs, trivia and trading between friends. |
-| Centro Ambulatorio San Antonio de Padua | Website for a medical center, with appointments and patient records. |
-| Óptica San Antonio | Website and product catalog for an optician's shop. |
-| San Antonio de Padua Parish | Parish website with announcements, schedules and a photo gallery. |
-| Cantoral SAP | The parish songbook, with chords, live transposition and PDF export. |
-| JN Transporte | Internal system for a trucking company to track drivers, trips and fuel costs. |
+**Backend**
 
-### Games
+<img src="assets/insignias/csharp.svg" alt="C#" height="32">
+<img src="assets/insignias/dotnet.svg" alt=".NET" height="32">
+<img src="assets/insignias/python.svg" alt="Python" height="32">
+<img src="assets/insignias/django.svg" alt="Django" height="32">
+<img src="assets/insignias/flask.svg" alt="Flask" height="32">
+<img src="assets/insignias/java.svg" alt="Java" height="32">
+<img src="assets/insignias/php.svg" alt="PHP" height="32">
 
-| Game | What it is | Platforms |
-|---|---|---|
-| [Mboirandy](https://nahuue.itch.io/mboirandy) | Adventure game. | Windows |
-| [Z13](https://nahuue.itch.io/z13) | Educational puzzle game. | Windows, macOS |
+**Data**
 
-<p align="center"><a href="https://github.com/Nahue404?tab=repositories">All my public repos →</a></p>
+<img src="assets/insignias/sql_server.svg" alt="SQL Server" height="32">
+<img src="assets/insignias/postgresql.svg" alt="PostgreSQL" height="32">
+<img src="assets/insignias/mysql.svg" alt="MySQL" height="32">
+<img src="assets/insignias/oracle.svg" alt="Oracle" height="32">
+<img src="assets/insignias/sqlite.svg" alt="SQLite" height="32">
+<img src="assets/insignias/supabase.svg" alt="Supabase" height="32">
 
-<img src="assets/linea_neon.svg" width="100%">
+**Web**
+
+<img src="assets/insignias/typescript.svg" alt="TypeScript" height="32">
+<img src="assets/insignias/javascript.svg" alt="JavaScript" height="32">
+<img src="assets/insignias/next_js.svg" alt="Next.js" height="32">
+<img src="assets/insignias/react.svg" alt="React" height="32">
+<img src="assets/insignias/tailwind_css.svg" alt="Tailwind CSS" height="32">
+<img src="assets/insignias/prisma.svg" alt="Prisma" height="32">
+<img src="assets/insignias/gsap.svg" alt="GSAP" height="32">
+
+**Mobile and games**
+
+<img src="assets/insignias/flutter.svg" alt="Flutter" height="32">
+<img src="assets/insignias/dart.svg" alt="Dart" height="32">
+<img src="assets/insignias/unity.svg" alt="Unity" height="32">
+
+**Servers and tools**
+
+<img src="assets/insignias/debian.svg" alt="Debian" height="32">
+<img src="assets/insignias/docker.svg" alt="Docker" height="32">
+<img src="assets/insignias/cloudflare.svg" alt="Cloudflare" height="32">
+<img src="assets/insignias/github_actions.svg" alt="GitHub Actions" height="32">
+<img src="assets/insignias/git.svg" alt="Git" height="32">
+<img src="assets/insignias/figma.svg" alt="Figma" height="32">
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nahue404/Nahue404/output/space-shooter.gif" alt="Contributions in the last year" width="100%">
+  <img src="assets/lenguajes.svg" alt="Languages across my own repositories" width="100%">
+</p>
+<p align="center"><sub>Counted across my own repos, private ones included. My C# and SQL Server work lives in company repos, so it is not in this chart.</sub></p>
+
+## Games
+
+[Mboirandy](https://nahuue.itch.io/mboirandy), an adventure game for Windows, and [Z13](https://nahuue.itch.io/z13), an educational puzzle game for Windows and macOS.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Nahue404/Nahue404/output/space-shooter.gif" alt="A space shooter playing through my contributions in the last year" width="100%">
 </p>
