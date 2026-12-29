@@ -69,47 +69,57 @@ I also built a ticketing system for events, with encrypted QR codes checked at t
 
 **Backend**
 
-<img src="assets/insignias/csharp.svg" alt="C#" height="32">
-<img src="assets/insignias/dotnet.svg" alt=".NET" height="32">
-<img src="assets/insignias/python.svg" alt="Python" height="32">
-<img src="assets/insignias/django.svg" alt="Django" height="32">
-<img src="assets/insignias/flask.svg" alt="Flask" height="32">
-<img src="assets/insignias/java.svg" alt="Java" height="32">
-<img src="assets/insignias/php.svg" alt="PHP" height="32">
+<p>
+  <img src="assets/insignias/csharp.svg" alt="C#" height="32">
+  <img src="assets/insignias/dotnet.svg" alt=".NET" height="32">
+  <img src="assets/insignias/python.svg" alt="Python" height="32">
+  <img src="assets/insignias/django.svg" alt="Django" height="32">
+  <img src="assets/insignias/flask.svg" alt="Flask" height="32">
+  <img src="assets/insignias/java.svg" alt="Java" height="32">
+  <img src="assets/insignias/php.svg" alt="PHP" height="32">
+</p>
 
 **Data**
 
-<img src="assets/insignias/sql_server.svg" alt="SQL Server" height="32">
-<img src="assets/insignias/postgresql.svg" alt="PostgreSQL" height="32">
-<img src="assets/insignias/mysql.svg" alt="MySQL" height="32">
-<img src="assets/insignias/oracle.svg" alt="Oracle" height="32">
-<img src="assets/insignias/sqlite.svg" alt="SQLite" height="32">
-<img src="assets/insignias/supabase.svg" alt="Supabase" height="32">
+<p>
+  <img src="assets/insignias/sql_server.svg" alt="SQL Server" height="32">
+  <img src="assets/insignias/postgresql.svg" alt="PostgreSQL" height="32">
+  <img src="assets/insignias/mysql.svg" alt="MySQL" height="32">
+  <img src="assets/insignias/oracle.svg" alt="Oracle" height="32">
+  <img src="assets/insignias/sqlite.svg" alt="SQLite" height="32">
+  <img src="assets/insignias/supabase.svg" alt="Supabase" height="32">
+</p>
 
 **Web**
 
-<img src="assets/insignias/typescript.svg" alt="TypeScript" height="32">
-<img src="assets/insignias/javascript.svg" alt="JavaScript" height="32">
-<img src="assets/insignias/next_js.svg" alt="Next.js" height="32">
-<img src="assets/insignias/react.svg" alt="React" height="32">
-<img src="assets/insignias/tailwind_css.svg" alt="Tailwind CSS" height="32">
-<img src="assets/insignias/prisma.svg" alt="Prisma" height="32">
-<img src="assets/insignias/gsap.svg" alt="GSAP" height="32">
+<p>
+  <img src="assets/insignias/typescript.svg" alt="TypeScript" height="32">
+  <img src="assets/insignias/javascript.svg" alt="JavaScript" height="32">
+  <img src="assets/insignias/next_js.svg" alt="Next.js" height="32">
+  <img src="assets/insignias/react.svg" alt="React" height="32">
+  <img src="assets/insignias/tailwind_css.svg" alt="Tailwind CSS" height="32">
+  <img src="assets/insignias/prisma.svg" alt="Prisma" height="32">
+  <img src="assets/insignias/gsap.svg" alt="GSAP" height="32">
+</p>
 
 **Mobile and games**
 
-<img src="assets/insignias/flutter.svg" alt="Flutter" height="32">
-<img src="assets/insignias/dart.svg" alt="Dart" height="32">
-<img src="assets/insignias/unity.svg" alt="Unity" height="32">
+<p>
+  <img src="assets/insignias/flutter.svg" alt="Flutter" height="32">
+  <img src="assets/insignias/dart.svg" alt="Dart" height="32">
+  <img src="assets/insignias/unity.svg" alt="Unity" height="32">
+</p>
 
 **Servers and tools**
 
-<img src="assets/insignias/debian.svg" alt="Debian" height="32">
-<img src="assets/insignias/docker.svg" alt="Docker" height="32">
-<img src="assets/insignias/cloudflare.svg" alt="Cloudflare" height="32">
-<img src="assets/insignias/github_actions.svg" alt="GitHub Actions" height="32">
-<img src="assets/insignias/git.svg" alt="Git" height="32">
-<img src="assets/insignias/figma.svg" alt="Figma" height="32">
+<p>
+  <img src="assets/insignias/debian.svg" alt="Debian" height="32">
+  <img src="assets/insignias/docker.svg" alt="Docker" height="32">
+  <img src="assets/insignias/cloudflare.svg" alt="Cloudflare" height="32">
+  <img src="assets/insignias/github_actions.svg" alt="GitHub Actions" height="32">
+  <img src="assets/insignias/git.svg" alt="Git" height="32">
+  <img src="assets/insignias/figma.svg" alt="Figma" height="32">
+</p>
 
 <p align="center">
   <img src="assets/lenguajes.svg" alt="Languages across my own repositories" width="100%">
