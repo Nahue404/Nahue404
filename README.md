@@ -15,27 +15,27 @@
 <table align="center">
   <tr>
     <td><b>Web</b></td>
-    <td><img src="assets/insignias/typescript.svg" alt="TypeScript"> <img src="assets/insignias/next_js.svg" alt="Next.js"> <img src="assets/insignias/react.svg" alt="React"> <img src="assets/insignias/tailwind_css.svg" alt="Tailwind CSS"> <img src="assets/insignias/prisma.svg" alt="Prisma"> <img src="assets/insignias/javascript.svg" alt="JavaScript"> <img src="assets/insignias/gsap.svg" alt="GSAP"></td>
+    <td><img src="assets/badges/typescript.svg" alt="TypeScript"> <img src="assets/badges/next_js.svg" alt="Next.js"> <img src="assets/badges/react.svg" alt="React"> <img src="assets/badges/tailwind_css.svg" alt="Tailwind CSS"> <img src="assets/badges/prisma.svg" alt="Prisma"> <img src="assets/badges/javascript.svg" alt="JavaScript"> <img src="assets/badges/gsap.svg" alt="GSAP"></td>
   </tr>
   <tr>
     <td><b>Python</b></td>
-    <td><img src="assets/insignias/python.svg" alt="Python"> <img src="assets/insignias/django.svg" alt="Django"> <img src="assets/insignias/flask.svg" alt="Flask"> <img src="assets/insignias/sqlalchemy.svg" alt="SQLAlchemy"></td>
+    <td><img src="assets/badges/python.svg" alt="Python"> <img src="assets/badges/django.svg" alt="Django"> <img src="assets/badges/flask.svg" alt="Flask"> <img src="assets/badges/sqlalchemy.svg" alt="SQLAlchemy"></td>
   </tr>
   <tr>
     <td><b>Mobile</b></td>
-    <td><img src="assets/insignias/flutter.svg" alt="Flutter"> <img src="assets/insignias/dart.svg" alt="Dart"> <img src="assets/insignias/riverpod.svg" alt="Riverpod"> <img src="assets/insignias/supabase.svg" alt="Supabase"></td>
+    <td><img src="assets/badges/flutter.svg" alt="Flutter"> <img src="assets/badges/dart.svg" alt="Dart"> <img src="assets/badges/riverpod.svg" alt="Riverpod"> <img src="assets/badges/supabase.svg" alt="Supabase"></td>
   </tr>
   <tr>
     <td><b>Data</b></td>
-    <td><img src="assets/insignias/mysql.svg" alt="MySQL"> <img src="assets/insignias/postgresql.svg" alt="PostgreSQL"> <img src="assets/insignias/sqlite.svg" alt="SQLite"> <img src="assets/insignias/sql_server.svg" alt="SQL Server"> <img src="assets/badge_oracle.svg" alt="Oracle"></td>
+    <td><img src="assets/badges/mysql.svg" alt="MySQL"> <img src="assets/badges/postgresql.svg" alt="PostgreSQL"> <img src="assets/badges/sqlite.svg" alt="SQLite"> <img src="assets/badges/sql_server.svg" alt="SQL Server"> <img src="assets/badge_oracle.svg" alt="Oracle"></td>
   </tr>
   <tr>
     <td><b>Also</b></td>
-    <td><img src="assets/insignias/php.svg" alt="PHP"> <img src="assets/insignias/java.svg" alt="Java"> <img src="assets/insignias/csharp.svg" alt="C#"> <img src="assets/insignias/dotnet.svg" alt=".NET"> <img src="assets/insignias/unity.svg" alt="Unity"></td>
+    <td><img src="assets/badges/php.svg" alt="PHP"> <img src="assets/badges/java.svg" alt="Java"> <img src="assets/badges/csharp.svg" alt="C#"> <img src="assets/badges/dotnet.svg" alt=".NET"> <img src="assets/badges/unity.svg" alt="Unity"></td>
   </tr>
   <tr>
     <td><b>Deploy & tools</b></td>
-    <td><img src="assets/insignias/vercel.svg" alt="Vercel"> <img src="assets/insignias/cloudinary.svg" alt="Cloudinary"> <img src="assets/insignias/docker.svg" alt="Docker"> <img src="assets/insignias/github_actions.svg" alt="GitHub Actions"> <img src="assets/insignias/git.svg" alt="Git"> <img src="assets/insignias/figma.svg" alt="Figma"></td>
+    <td><img src="assets/badges/vercel.svg" alt="Vercel"> <img src="assets/badges/cloudinary.svg" alt="Cloudinary"> <img src="assets/badges/docker.svg" alt="Docker"> <img src="assets/badges/github_actions.svg" alt="GitHub Actions"> <img src="assets/badges/git.svg" alt="Git"> <img src="assets/badges/figma.svg" alt="Figma"></td>
   </tr>
 </table>
 
